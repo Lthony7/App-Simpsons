@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- TV screen / Video play icon -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M42,10H6C3.79,10 2,11.79 2,14v20c0,2.21 1.79,4 4,4h36c2.21,0 4,-1.79 4,-4V14C46,11.79 44.21,10 42,10zM19,30V18l12,6L19,30z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M16.5,4L21,10h-3.5L13,4h3.5zM31.5,4L27,10h3.5L35,4h-3.5z" />
+</vector>

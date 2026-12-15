@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="80dp"
+    android:viewportWidth="300"
+    android:viewportHeight="80">
+
+    <!-- Background light blue matching user image -->
+    <path
+        android:fillColor="#EBF7FF"
+        android:pathData="M0,0h300v80h-300z" />
+
+    <!-- "THE SIMPSONS API" Yellow Text Effect with Black Stroke Simulation -->
+    <!-- T -->
+    <path android:fillColor="#111111" android:pathData="M15,22h22v7h-7v27h-8v-27h-7z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M16,23h20v5h-6v27h-8v-27h-6z"/>
+
+    <!-- H -->
+    <path android:fillColor="#111111" android:pathData="M40,22h8v11h8v-11h8v34h-8v-15h-8v15h-8z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M41,23h6v11h8v-11h6v32h-6v-13h-8v13h-6z"/>
+
+    <!-- E -->
+    <path android:fillColor="#111111" android:pathData="M67,22h20v7h-12v6h10v7h-10v7h12v7h-20z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M68,23h18v5h-10v6h10v5h-10v7h10v5h-18z"/>
+
+    <!-- SIMPSONS -->
+    <!-- S -->
+    <path android:fillColor="#111111" android:pathData="M98,22h18v7h-11v6h11v21h-18v-7h11v-6h-11z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M99,23h16v5h-9v6h9v19h-16v-5h9v-6h-9z"/>
+
+    <!-- I -->
+    <path android:fillColor="#111111" android:pathData="M119,22h8v34h-8z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M120,23h6v32h-6z"/>
+
+    <!-- M -->
+    <path android:fillColor="#111111" android:pathData="M130,22h8l5,15l5,-15h8v34h-7v-20l-6,18h-4l-6,-18v20h-7z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M131,23h6l5,15l5,-15h6v32h-5v-20l-6,18h-2l-6,-18v20h-5z"/>
+
+    <!-- P -->
+    <path android:fillColor="#111111" android:pathData="M159,22h16v18h-9v16h-7zM166,28v6h3v-6z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M160,23h14v16h-7v15h-5zM166,29v4h2v-4z"/>
+
+    <!-- S -->
+    <path android:fillColor="#111111" android:pathData="M178,22h18v7h-11v6h11v21h-18v-7h11v-6h-11z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M179,23h16v5h-9v6h9v19h-16v-5h9v-6h-9z"/>
+
+    <!-- O -->
+    <path android:fillColor="#111111" android:pathData="M199,22h18v34h-18zM206,29v20h4v-20z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M200,23h16v32h-16zM207,30v18h2v-18z"/>
+
+    <!-- N -->
+    <path android:fillColor="#111111" android:pathData="M220,22h8l7,20v-20h7v34h-7l-8,-21v21h-7z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M221,23h6l7,20v-20h5v32h-5l-8,-21v21h-5z"/>
+
+    <!-- S -->
+    <path android:fillColor="#111111" android:pathData="M244,22h18v7h-11v6h11v21h-18v-7h11v-6h-11z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M245,23h16v5h-9v6h9v19h-16v-5h9v-6h-9z"/>
+
+    <!-- API -->
+    <!-- A -->
+    <path android:fillColor="#111111" android:pathData="M266,22h16v34h-7v-10h-3v10h-6zM272,28v8h3v-8z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M267,23h14v32h-5v-10h-3v10h-6zM272,29v6h3v-6z"/>
+
+    <!-- P -->
+    <path android:fillColor="#111111" android:pathData="M284,22h14v18h-7v16h-7zM290,28v6h2v-6z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M285,23h12v16h-5v15h-5zM290,29v4h2v-4z"/>
+
+</vector>

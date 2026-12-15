@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- User / Character avatar icon -->
+    <path
+        android:fillColor="#FFD200"
+        android:pathData="M24,4C16.27,4 10,10.27 10,18c0,6.03 3.82,11.17 9.19,13.14C11.53,33.72 6,40.18 6,48h36c0,-7.82 -5.53,-14.28 -13.19,-16.86C34.18,29.17 38,24.03 38,18C38,10.27 31.73,4 24,4z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M24,8c-5.52,0 -10,4.48 -10,10s4.48,10 10,10 10,-4.48 10,-10S29.52,8 24,8zM24,34c-9.33,0 -18,4.67 -18,14h36C42,38.67 33.33,34 24,34z" />
+</vector>
